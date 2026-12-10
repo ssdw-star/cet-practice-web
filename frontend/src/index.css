@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --paper-bg: #faf8f4;
+    --paper-card: #ffffff;
+    --paper-subtle: #f3efe7;
+    --paper-border: #e5dfd3;
+    --ink-primary: #1e242b;
+    --ink-secondary: #5a626e;
+    --accent-primary: #254e7a;
+  }
+
+  .dark {
+    --paper-bg: #12151a;
+    --paper-card: #1a1f27;
+    --paper-subtle: #222833;
+    --paper-border: #2e3542;
+    --ink-primary: #ece9e2;
+    --ink-secondary: #9ba3b0;
+    --accent-primary: #72a7e5;
+  }
+
+  html,
+  body {
+    background-color: var(--paper-bg);
+    color: var(--ink-primary);
+    font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei UI", "Microsoft YaHei", "Noto Sans SC", system-ui, -apple-system, sans-serif;
+  }
+
+  .font-serif-academic {
+    font-family: "Georgia", "Cambria", "Times New Roman", "Songti SC", "STSong", "SimSun", serif;
+  }
+}
+
+/* Custom subtle scrollbars for desktop split-pane */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(120, 114, 102, 0.28);
+  border-radius: 9999px;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: rgba(160, 170, 185, 0.25);
+}

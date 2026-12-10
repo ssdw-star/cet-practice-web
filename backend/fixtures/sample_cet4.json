@@ -1,0 +1,214 @@
+{
+  "id": "fixture-cet4-2025-06-1",
+  "level": "CET4",
+  "year": 2025,
+  "month": 6,
+  "set_no": 1,
+  "title": "CET-4 Synthetic Fixture Paper (Unit Test Only)",
+  "coverage": "full_paper",
+  "has_audio": true,
+  "has_transcript": true,
+  "audio_filename": "sample_cet4.wav",
+  "source_meta": {
+    "source_type": "fixture",
+    "source_ref": "backend/fixtures/sample_cet4.json",
+    "usage_scope": "automated_tests_only"
+  },
+  "writing": {
+    "directions": "For this part, you are allowed 30 minutes to write a short essay on campus library habits.",
+    "prompt": "Write an essay on how digital tools complement quiet reading in university libraries.",
+    "sample_essay": "University libraries remain essential spaces for deep concentration, even as digital tools expand access to academic resources.",
+    "explanation": "Fixture writing prompt for schema and UI testing."
+  },
+  "listening": {
+    "directions": "In this section, listen to the short synthetic clip and answer the questions.",
+    "questions": [
+      {
+        "number": 1,
+        "section": "listening",
+        "prompt": "What did the library announce for exam week?",
+        "options": {
+          "A": "Extended evening opening hours.",
+          "B": "A temporary roof renovation.",
+          "C": "New cafeteria meal vouchers.",
+          "D": "Reduced textbook borrowing limits."
+        },
+        "answer": "A",
+        "explanation": "The announcement explicitly mentions staying open until midnight during exam week.",
+        "transcript_segment_id": "seg-1",
+        "evidence_quote": "The main campus library will extend its evening hours until midnight throughout exam week."
+      },
+      {
+        "number": 2,
+        "section": "listening",
+        "prompt": "Where should students reserve quiet study booths?",
+        "options": {
+          "A": "At the north gate desk.",
+          "B": "Through the campus mobile portal.",
+          "C": "By emailing the department chair.",
+          "D": "Inside the basement archive."
+        },
+        "answer": "B",
+        "explanation": "Students are instructed to book study booths online via the campus portal.",
+        "transcript_segment_id": "seg-1",
+        "evidence_quote": "Quiet study booths can be reserved through the campus mobile portal up to two days in advance."
+      },
+      {
+        "number": 16,
+        "section": "listening",
+        "prompt": "Why do researchers favor spaced repetition?",
+        "options": {
+          "A": "It eliminates the need for reading.",
+          "B": "It strengthens long-term memory consolidation.",
+          "C": "It shortens lecture durations.",
+          "D": "It replaces group discussions."
+        },
+        "answer": "B",
+        "explanation": "The passage emphasizes long-term memory retention from spaced review intervals.",
+        "transcript_segment_id": "seg-2",
+        "evidence_quote": "Reviewing vocabulary at expanding intervals significantly strengthens long-term memory consolidation."
+      }
+    ],
+    "transcript_segments": [
+      {
+        "id": "seg-1",
+        "label": "News Report 1 (Q1-Q2)",
+        "speaker": "Announcer",
+        "text": "The main campus library will extend its evening hours until midnight throughout exam week. Quiet study booths can be reserved through the campus mobile portal up to two days in advance.",
+        "translation": "主校区图书馆将在考试周期间把晚间开放时间延长至午夜。安静自习隔间可提前两天通过校园移动门户预约。",
+        "question_numbers": [1, 2],
+        "start_sec": 0.0,
+        "end_sec": 0.5,
+        "evidence_quote": "The main campus library will extend its evening hours until midnight throughout exam week."
+      },
+      {
+        "id": "seg-2",
+        "label": "Passage 1 (Q16)",
+        "speaker": "Narrator",
+        "text": "Reviewing vocabulary at expanding intervals significantly strengthens long-term memory consolidation compared with cramming in a single night.",
+        "translation": "与一晚突击相比，按递增间隔复习词汇能显著增强长期记忆巩固。",
+        "question_numbers": [16],
+        "start_sec": 0.5,
+        "end_sec": 1.0,
+        "evidence_quote": "Reviewing vocabulary at expanding intervals significantly strengthens long-term memory consolidation."
+      }
+    ]
+  },
+  "reading_banked": {
+    "directions": "Select one word for each blank from the word bank.",
+    "passage": "Urban parks provide [26] shade during hot summers and encourage residents to [27] daily walking habits.",
+    "word_bank": {
+      "A": "abundant",
+      "B": "adopt",
+      "C": "fragile",
+      "D": "neglect"
+    },
+    "questions": [
+      {
+        "number": 26,
+        "section": "reading_banked",
+        "prompt": "Blank 26",
+        "options": {
+          "A": "abundant",
+          "B": "adopt",
+          "C": "fragile",
+          "D": "neglect"
+        },
+        "answer": "A",
+        "explanation": "An adjective meaning plentiful fits before 'shade'.",
+        "evidence_quote": "Urban parks provide abundant shade during hot summers"
+      },
+      {
+        "number": 27,
+        "section": "reading_banked",
+        "prompt": "Blank 27",
+        "options": {
+          "A": "abundant",
+          "B": "adopt",
+          "C": "fragile",
+          "D": "neglect"
+        },
+        "answer": "B",
+        "explanation": "'adopt habits' is the standard verb collocation.",
+        "evidence_quote": "encourage residents to adopt daily walking habits"
+      }
+    ]
+  },
+  "reading_matching": {
+    "directions": "Identify the paragraph from which the statement is derived.",
+    "title": "Community Solar Microgrids",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Neighborhood solar microgrids allow rooftops to share surplus electricity during peak afternoon demand."
+      },
+      {
+        "label": "B",
+        "text": "Battery storage units keep essential clinics powered even when regional transmission lines face storms."
+      }
+    ],
+    "questions": [
+      {
+        "number": 36,
+        "section": "reading_matching",
+        "prompt": "Stored battery power helps local medical facilities stay operational in severe weather.",
+        "options": {
+          "A": "Paragraph A",
+          "B": "Paragraph B"
+        },
+        "answer": "B",
+        "explanation": "Paragraph B mentions clinics staying powered during storms.",
+        "evidence_quote": "Battery storage units keep essential clinics powered even when regional transmission lines face storms."
+      }
+    ]
+  },
+  "reading_careful": {
+    "directions": "Choose the best answer based on the passage.",
+    "passages": [
+      {
+        "id": "p1",
+        "label": "Passage One",
+        "text": "Public transit agencies have begun redesigning bus routes around frequent all-day corridors rather than peak-only commuter loops. Cities that adopted higher off-peak frequency observed steadier ridership growth among shift workers and students.",
+        "translation": "公共交通机构已开始围绕全天高频走廊重新设计公交线路，而不是仅限高峰期的通勤环线。"
+      }
+    ],
+    "questions": [
+      {
+        "number": 46,
+        "section": "reading_careful",
+        "prompt": "What change did public transit agencies introduce?",
+        "options": {
+          "A": "Eliminating student fare discounts.",
+          "B": "Prioritizing frequent all-day bus corridors.",
+          "C": "Closing suburban bus terminals.",
+          "D": "Replacing buses with private taxis."
+        },
+        "answer": "B",
+        "explanation": "The first sentence states they redesigned bus routes around frequent all-day corridors.",
+        "evidence_quote": "redesigning bus routes around frequent all-day corridors",
+        "passage_id": "p1"
+      },
+      {
+        "number": 47,
+        "section": "reading_careful",
+        "prompt": "Who notably benefited from higher off-peak bus frequency?",
+        "options": {
+          "A": "Shift workers and students.",
+          "B": "Long-distance freight drivers.",
+          "C": "Airline ground crews.",
+          "D": "Highway toll operators."
+        },
+        "answer": "A",
+        "explanation": "The second sentence highlights steadier ridership growth among shift workers and students.",
+        "evidence_quote": "steadier ridership growth among shift workers and students",
+        "passage_id": "p1"
+      }
+    ]
+  },
+  "translation": {
+    "directions": "Translate the following Chinese paragraph into English.",
+    "source_text": "近年来，越来越多的大学生选择在图书馆和自习室里进行规律的英语精听训练。",
+    "reference_translation": "In recent years, an increasing number of college students have chosen to practice intensive English listening regularly in libraries and study rooms.",
+    "explanation": "Use present perfect tense for '近年来'."
+  }
+}

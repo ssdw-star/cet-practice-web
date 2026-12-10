@@ -1,0 +1,6 @@
+# Orca worktree shared cache configuration
+# Uncomment once dependencies or imported data are initialized:
+# shared:
+#   - backend/.venv
+#   - frontend/node_modules
+#   - data

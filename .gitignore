@@ -1,0 +1,30 @@
+# Dependencies & builds
+node_modules/
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
+backend/.venv/
+backend/**/__pycache__/
+**/__pycache__/
+*.pyc
+
+# Local personal exam data, audio & runtime DB (NEVER commit copyrighted materials)
+data/
+*.db
+*.sqlite
+*.sqlite3
+*.mp3
+*.MP3
+*.m4a
+*.wav
+!backend/fixtures/sample_cet4.wav
+*.pdf
+*.doc
+*.docx
+
+# Env & OS files
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
